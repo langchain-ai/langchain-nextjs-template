@@ -5,16 +5,16 @@ __metadata:
   version: 6
   cacheKey: 8
 
-"@ai-sdk/gateway@npm:4.0.52":
-  version: 4.0.52
-  resolution: "@ai-sdk/gateway@npm:4.0.52"
+"@ai-sdk/gateway@npm:4.0.161":
+  version: 4.0.161
+  resolution: "@ai-sdk/gateway@npm:4.0.161"
   dependencies:
-    "@ai-sdk/provider": 4.0.7
-    "@ai-sdk/provider-utils": 5.0.27
+    "@ai-sdk/provider": 4.0.40
+    "@ai-sdk/provider-utils": 5.0.87
     "@vercel/oidc": 3.2.0
   peerDependencies:
     zod: ^3.25.76 || ^4.1.8
-  checksum: 6aab31ff8d1a64babd3489e3da293166af49a4429aca3d1b0c1b33951f235e9b3df8e941c1d738276dbaf6e0d1233a9e4222313b9b1004ad7f052c0e2ba2529c
+  checksum: 55807dea2f8cbee7babab0e4472a158f74faafedd0966ffef43e1cbd98238c527e5e9aec44678c61a78d807cbbbf422c645f1f2806cd42ca1f6cabd36672b7cc
   languageName: node
   linkType: hard
 
@@ -58,21 +58,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@ai-sdk/provider-utils@npm:5.0.27":
-  version: 5.0.27
-  resolution: "@ai-sdk/provider-utils@npm:5.0.27"
-  dependencies:
-    "@ai-sdk/provider": 4.0.7
-    "@standard-schema/spec": ^1.1.0
-    "@workflow/serde": 4.1.0
-    eventsource-parser: ^3.0.8
-    undici: ^7.28.0
-  peerDependencies:
-    zod: ^3.25.76 || ^4.1.8
-  checksum: 0f5b0f61ddea8ab6cecadc35a04de7ede8eafc4c9a192dbef99611d2b9de8fdb9d1b289ff87a2cf87fdcd10f565bf62d8395ed452dfc24681644927549e39d09
-  languageName: node
-  linkType: hard
-
 "@ai-sdk/provider-utils@npm:5.0.36":
   version: 5.0.36
   resolution: "@ai-sdk/provider-utils@npm:5.0.36"
@@ -103,6 +88,20 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@ai-sdk/provider-utils@npm:5.0.87":
+  version: 5.0.87
+  resolution: "@ai-sdk/provider-utils@npm:5.0.87"
+  dependencies:
+    "@ai-sdk/provider": 4.0.40
+    "@standard-schema/spec": ^1.1.0
+    "@workflow/serde": 4.1.0
+    eventsource-parser: ^3.1.1
+  peerDependencies:
+    zod: ^3.25.76 || ^4.1.8
+  checksum: 787cfff4c641a4acff589eff7a15e736b5511b9f8ac0594179ad72ebfb1c6def2e97d40463f71af6e29c7d5549975385da904ddfad78bf1da3982ffaa5b63483
+  languageName: node
+  linkType: hard
+
 "@ai-sdk/provider@npm:4.0.10":
   version: 4.0.10
   resolution: "@ai-sdk/provider@npm:4.0.10"
@@ -121,12 +120,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@ai-sdk/provider@npm:4.0.7":
-  version: 4.0.7
-  resolution: "@ai-sdk/provider@npm:4.0.7"
+"@ai-sdk/provider@npm:4.0.40":
+  version: 4.0.40
+  resolution: "@ai-sdk/provider@npm:4.0.40"
   dependencies:
     json-schema: ^0.4.0
-  checksum: 95ef6f8edade2695a46d2630e5136c9349b93f4bb9d7438d621bdd8e0dbfa3ab241c3f2d4e2c69e7da9c623382e3bfb86c6faa0c1ba56fbd9c393bd35b507bbd
+  checksum: 79bd7af695351841ac133cd02f8514a8399e372c10f5fb33a5aa518c651013e219e8989e6c15bcc35f81b39da798f44c69722e8c91e9f7b768b06f1dd947f683
   languageName: node
   linkType: hard
 
@@ -2609,16 +2608,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ai@npm:^7.0.66":
-  version: 7.0.66
-  resolution: "ai@npm:7.0.66"
+"ai@npm:^7.0.188":
+  version: 7.0.188
+  resolution: "ai@npm:7.0.188"
   dependencies:
-    "@ai-sdk/gateway": 4.0.52
-    "@ai-sdk/provider": 4.0.7
-    "@ai-sdk/provider-utils": 5.0.27
+    "@ai-sdk/gateway": 4.0.161
+    "@ai-sdk/provider": 4.0.40
+    "@ai-sdk/provider-utils": 5.0.87
   peerDependencies:
     zod: ^3.25.76 || ^4.1.8
-  checksum: 8a82027f793d675e3c121e250f054dd55dbfb39fa15c6cc2f8237fa2445407836e86cec278ce9ec204baaac660d5eae5605749aecd1df959450c13e74f5f068f
+  checksum: 41c88f3acdbe836590fe2476e82cb73348017d4fea1fcdb2131a17d214582a9f6d9daae65638e651e31709439b1cb58a9143e19908e31dc9b5daf3da035ec08d
   languageName: node
   linkType: hard
 
@@ -3986,7 +3985,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eventsource-parser@npm:^3.0.8":
+"eventsource-parser@npm:^3.0.8, eventsource-parser@npm:^3.1.1":
   version: 3.1.1
   resolution: "eventsource-parser@npm:3.1.1"
   checksum: ab220722d2ae82818b92e0d92a2fd333102f384a0314190ad1d469dc9598ade8047bb83644e3b09f7766becbda9b84a265508b66272aa57d8c76d2afd5c29fa8
@@ -5084,7 +5083,7 @@ __metadata:
     "@types/node": 20.12.12
     "@types/react": 19.3.0
     "@types/react-dom": 19.3.0
-    ai: ^7.0.66
+    ai: ^7.0.188
     autoprefixer: 10.5.6
     class-variance-authority: ^0.7.1
     clsx: ^2.1.1
@@ -6992,7 +6991,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"undici@npm:^7.28.0, undici@npm:^7.29.0":
+"undici@npm:^7.29.0":
   version: 7.30.1
   resolution: "undici@npm:7.30.1"
   checksum: 690eac72898071c9a2d100c7653dc4fa90b70666877a7a3a0c264a96e3ebe6c2110ce3e89bcd4ecdd635db6871355e64992d088adcc473ee59bd2b92119ce28b
