@@ -3147,14 +3147,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cross-spawn@npm:^7.1.0":
-  version: 7.1.0
-  resolution: "cross-spawn@npm:7.1.0"
+"cross-spawn@npm:^7.1.1":
+  version: 7.1.1
+  resolution: "cross-spawn@npm:7.1.1"
   dependencies:
     path-key: ^3.1.0
     shebang-command: ^2.0.0
     which: ^2.0.1
-  checksum: da5d48df4a84786d7670b511f6ff3717e851c745cb4c85bcc47058035a87b3cd2f7628c7a21b866180a3d1aab6753e5f7e3133a9f3c88f6a71ab6d786b563503
+  checksum: 9e1063ef8f94b75d95edadcbda739f9a104ad951c2931abdcdcbeef12b5699808295918aa11aeb7a0c452e4aff9a7e9046c9fdb1bf4d0022376b2927311e8a60
   languageName: node
   linkType: hard
 
