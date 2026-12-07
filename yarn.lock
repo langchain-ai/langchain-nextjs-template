@@ -956,9 +956,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@langchain/langgraph-sdk@npm:^1.16.0":
-  version: 1.16.0
-  resolution: "@langchain/langgraph-sdk@npm:1.16.0"
+"@langchain/langgraph-sdk@npm:^1.17.0":
+  version: 1.17.0
+  resolution: "@langchain/langgraph-sdk@npm:1.17.0"
   dependencies:
     "@langchain/protocol": ^0.0.21
     "@types/json-schema": ^7.0.15
@@ -973,7 +973,7 @@ __metadata:
       optional: true
     react-dom:
       optional: true
-  checksum: 8d8e285763cb540a75780a06bf2337a5bf233fb750bbad19f4b7423d725b14c3537030660c29c590d54522a56b644099b9e81af6f068c19c04c46020fec74457
+  checksum: e77364201ab1f9cd2ac32b2acc3208d15f0b3ec26b89d051ca6dc0f4732a9e059c30aa9d0d1ce2a6c5211d0cfdaa9e5b73c3d9542f01208d314ed4a0b0c79ec3
   languageName: node
   linkType: hard
 
@@ -5071,7 +5071,7 @@ __metadata:
     "@langchain/classic": ^1.0.61
     "@langchain/core": ^1.2.14
     "@langchain/langgraph": ^1.4.10
-    "@langchain/langgraph-sdk": ^1.16.0
+    "@langchain/langgraph-sdk": ^1.17.0
     "@langchain/openai": ^1.8.4
     "@langchain/tavily": ^1.2.1
     "@next/bundle-analyzer": ^16.4.6
